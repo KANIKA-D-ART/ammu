@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>G0845: Guard Memory</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game-shell">
+    <header class="hud-bar">
+      <div class="title-block">
+        <h1>G0845: Guard Memory</h1>
+        <span class="subtitle">Reach the green exit unseen</span>
+      </div>
+      <div class="status-pills">
+        <div class="pill" id="state-pill">STATE: <strong id="global-state">INFILTRATE</strong></div>
+        <div class="pill">TIME: <strong id="timer">0.0s</strong></div>
+        <div class="pill">ALERTS: <strong id="alerts">0</strong></div>
+      </div>
+    </header>
+
+    <div class="canvas-wrap">
+      <canvas id="game" width="960" height="576"></canvas>
+
+      <div id="overlay" class="overlay hidden">
+        <div class="overlay-card">
+          <h2 id="overlay-title">ESCAPED</h2>
+          <p id="overlay-desc">You reached the exit without being caught.</p>
+          <div id="overlay-stats" class="overlay-stats"></div>
+          <button id="restart-btn" type="button">Play Again (R)</button>
+        </div>
+      </div>
+    </div>
+
+    <footer class="controls-bar">
+      <span><kbd>WASD</kbd> / <kbd>Arrows</kbd> Move</span>
+      <span><kbd>Shift</kbd> Sneak (quiet)</span>
+      <span><kbd>R</kbd> Restart</span>
+      <span><kbd>G</kbd> Toggle AI Debug</span>
+      <span class="legend">
+        <i class="dot patrol"></i>Patrol
+        <i class="dot alert"></i>Detect
+        <i class="dot investigate"></i>Investigate
+        <i class="dot search"></i>Search
+        <i class="dot lkp"></i>Last Known Pos
+      </span>
+    </footer>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
